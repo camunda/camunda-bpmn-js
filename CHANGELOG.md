@@ -6,6 +6,9 @@ All notable changes to [camunda-bpmn-js](https://github.com/camunda/camunda-bpmn
 
 ___Note:__ Yet to be released changes appear here._
 
+* `FEAT`: add opt-in `ResourceDrilldownModule` to drill down from linked elements into resources
+* `FEAT`: fire `resources.changed` when resources are set
+
 ## 5.39.0
 
 * `DEPS`: update to `@bpmn-io/properties-panel@3.60.2`

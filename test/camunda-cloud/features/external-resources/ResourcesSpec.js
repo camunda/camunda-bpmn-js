@@ -559,6 +559,26 @@ describe('camunda-cloud/features/external-resources - Resources', function() {
 
 
   });
+
+  describe('set', function() {
+
+    it('should fire <resources.changed>', inject(function(eventBus, resources) {
+
+      // given
+      const events = [];
+
+      eventBus.on('resources.changed', event => events.push(event));
+
+      // when
+      resources.set(resourcesJSON);
+
+      // then
+      expect(events).to.have.length(1);
+      expect(events[0].resources).to.equal(resourcesJSON);
+    }));
+
+  });
+
 });
 
 

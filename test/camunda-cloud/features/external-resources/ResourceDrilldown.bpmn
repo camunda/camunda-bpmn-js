@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bpmn:definitions xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:zeebe="http://camunda.org/schema/zeebe/1.0" xmlns:modeler="http://camunda.org/schema/modeler/1.0" id="Definitions_1" targetNamespace="http://bpmn.io/schema/bpmn" exporter="Camunda Modeler" exporterVersion="5.54.0" modeler:executionPlatform="Camunda Cloud" modeler:executionPlatformVersion="8.8.0">
+  <bpmn:process id="Process_1" isExecutable="true">
+    <bpmn:callActivity id="CALL_ACTIVITY" name="Call Activity">
+      <bpmn:extensionElements>
+        <zeebe:calledElement processId="paymentProcess" propagateAllChildVariables="false" />
+      </bpmn:extensionElements>
+    </bpmn:callActivity>
+    <bpmn:businessRuleTask id="BUSINESS_RULE_TASK" name="Business Rule Task">
+      <bpmn:extensionElements>
+        <zeebe:calledDecision decisionId="creditScore" resultVariable="result" />
+      </bpmn:extensionElements>
+    </bpmn:businessRuleTask>
+    <bpmn:userTask id="USER_TASK" name="User Task">
+      <bpmn:extensionElements>
+        <zeebe:formDefinition formId="invoiceForm" />
+        <zeebe:userTask />
+      </bpmn:extensionElements>
+    </bpmn:userTask>
+    <bpmn:callActivity id="CALL_ACTIVITY_UNKNOWN" name="Unknown">
+      <bpmn:extensionElements>
+        <zeebe:calledElement processId="unknownProcess" propagateAllChildVariables="false" />
+      </bpmn:extensionElements>
+    </bpmn:callActivity>
+    <bpmn:callActivity id="CALL_ACTIVITY_EXPRESSION" name="Expression">
+      <bpmn:extensionElements>
+        <zeebe:calledElement processId="=&#34;paymentProcess&#34;" propagateAllChildVariables="false" />
+      </bpmn:extensionElements>
+    </bpmn:callActivity>
+    <bpmn:callActivity id="CALL_ACTIVITY_EMPTY" name="Empty" />
+    <bpmn:userTask id="USER_TASK_FORM_KEY" name="Form Key">
+      <bpmn:extensionElements>
+        <zeebe:formDefinition formKey="invoiceForm" />
+      </bpmn:extensionElements>
+    </bpmn:userTask>
+    <bpmn:task id="TASK" name="Task" />
+  </bpmn:process>
+  <bpmndi:BPMNDiagram id="BPMNDiagram_1">
+    <bpmndi:BPMNPlane id="BPMNPlane_1" bpmnElement="Process_1">
+      <bpmndi:BPMNShape id="CALL_ACTIVITY_di" bpmnElement="CALL_ACTIVITY">
+        <dc:Bounds x="150" y="100" width="100" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="BUSINESS_RULE_TASK_di" bpmnElement="BUSINESS_RULE_TASK">
+        <dc:Bounds x="300" y="100" width="100" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="USER_TASK_di" bpmnElement="USER_TASK">
+        <dc:Bounds x="450" y="100" width="100" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="CALL_ACTIVITY_UNKNOWN_di" bpmnElement="CALL_ACTIVITY_UNKNOWN">
+        <dc:Bounds x="150" y="250" width="100" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="CALL_ACTIVITY_EXPRESSION_di" bpmnElement="CALL_ACTIVITY_EXPRESSION">
+        <dc:Bounds x="300" y="250" width="100" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="CALL_ACTIVITY_EMPTY_di" bpmnElement="CALL_ACTIVITY_EMPTY">
+        <dc:Bounds x="450" y="250" width="100" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="USER_TASK_FORM_KEY_di" bpmnElement="USER_TASK_FORM_KEY">
+        <dc:Bounds x="600" y="250" width="100" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="TASK_di" bpmnElement="TASK">
+        <dc:Bounds x="600" y="100" width="100" height="80" />
+      </bpmndi:BPMNShape>
+    </bpmndi:BPMNPlane>
+  </bpmndi:BPMNDiagram>
+</bpmn:definitions>
