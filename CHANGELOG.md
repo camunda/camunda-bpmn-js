@@ -6,6 +6,26 @@ All notable changes to [camunda-bpmn-js](https://github.com/camunda/camunda-bpmn
 
 ___Note:__ Yet to be released changes appear here._
 
+* `DEPS`: update to `bpmn-js-element-templates@2.41.0`
+* `DEPS`: update to `@bpmn-io/variable-resolver@3.4.0`
+* `DEPS`: update to `zeebe-bpmn-moddle@2.0.1`
+
+### Key Changes in Element Templates
+
+* `FEAT`: support template `updatePaths` to preserve user input when updating or migrating templates ([bpmn-io/bpmn-js-element-templates#325](https://github.com/bpmn-io/bpmn-js-element-templates/pull/325))
+* `FEAT`: add `elementTemplates.getUpdate` and `elementTemplates.getUpdateDetails` to get available updates or migrations of an element, and the attributed changes ([bpmn-io/bpmn-js-element-templates#325](https://github.com/bpmn-io/bpmn-js-element-templates/pull/325))
+* `FEAT`: add _Review changes_ action to the properties panel update notice, firing `elementTemplates.reviewChanges` ([bpmn-io/bpmn-js-element-templates#325](https://github.com/bpmn-io/bpmn-js-element-templates/pull/325))
+* `FEAT`: allow to get latest template regardless of compatibility via `getLatest(id, { incompatible: true })` ([bpmn-io/bpmn-js-element-templates#327](https://github.com/bpmn-io/bpmn-js-element-templates/pull/327))
+
+### Key Changes in Properties Panel
+
+* `FEAT`: analyze all FEEL-enabled zeebe properties ([bpmn-io/variable-resolver#134](https://github.com/bpmn-io/variable-resolver/pull/134))
+* `FEAT`: analyze extension elements on the process ([bpmn-io/variable-resolver#134](https://github.com/bpmn-io/variable-resolver/pull/134))
+
+### Key Changes in Modeling
+
+* `FIX`: remove unsupported `variableNames` from `zeebe:ConditionalFilter` ([camunda/zeebe-bpmn-moddle#97](https://github.com/camunda/zeebe-bpmn-moddle/pull/97))
+
 ## 5.39.0
 
 * `DEPS`: update to `@bpmn-io/properties-panel@3.60.2`
