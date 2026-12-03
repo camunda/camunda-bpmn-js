@@ -42,7 +42,8 @@ const assets = [
   'element-templates.css',
   'properties-panel.css',
   'color-picker.css',
-  'element-template-chooser.css'
+  'element-template-chooser.css',
+  'popup-menu.css'
 ];
 
 const testMatrix = getAllCombinations(domains, distributions, environments);
