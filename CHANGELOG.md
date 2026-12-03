@@ -6,6 +6,8 @@ All notable changes to [camunda-bpmn-js](https://github.com/camunda/camunda-bpmn
 
 ___Note:__ Yet to be released changes appear here._
 
+## 5.40.0
+
 * `DEPS`: update to `bpmn-js-element-templates@2.41.0`
 * `DEPS`: update to `@bpmn-io/variable-resolver@3.4.0`
 * `DEPS`: update to `zeebe-bpmn-moddle@2.0.1`
