@@ -29,7 +29,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/camunda/camunda-bpmn-js"
+    "url": "git+https://github.com/camunda/camunda-bpmn-js.git"
   },
   "keywords": [
     "bpmn",
