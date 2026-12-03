@@ -23,8 +23,8 @@
     "start:cloud-viewer": "cross-env SINGLE_START=camunda-cloud-viewer npm run dev",
     "start:platform-navigated-viewer": "cross-env SINGLE_START=camunda-platform-navigated-viewer npm run dev",
     "start:cloud-navigated-viewer": "cross-env SINGLE_START=camunda-cloud-navigated-viewer npm run dev",
-    "prepublishOnly": "run-s generate-types test:distro",
-    "prepare": "run-s clean distro",
+    "preversion": "run-s clean distro generate-types test:distro",
+    "prepare": "run-s distro:assets",
     "generate-types": "run-s generate-types:*",
     "generate-types:generate": "del-cli \"lib/**/*.d.ts\" && bio-dts -r --resolveJsonModule --esModuleInterop lib",
     "generate-types:test": "tsc --noEmit"
