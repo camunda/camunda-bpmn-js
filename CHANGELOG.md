@@ -6,6 +6,27 @@ All notable changes to [camunda-bpmn-js](https://github.com/camunda/camunda-bpmn
 
 ___Note:__ Yet to be released changes appear here._
 
+* `DEPS`: update to `@bpmn-io/properties-panel@3.62.0`
+* `DEPS`: update to `bpmn-js-element-templates@2.44.0`
+* `DEPS`: update to `zeebe-bpmn-moddle@2.1.0`
+
+### Key Changes in Element Templates
+
+* `FEAT`: linting uses custom migration message if available ([bpmn-io/bpmn-js-element-templates#342](https://github.com/bpmn-io/bpmn-js-element-templates/pull/342))
+* `FEAT`: display host diagnostics on configuration chooser cards ([bpmn-io/bpmn-js-element-templates#341](https://github.com/bpmn-io/bpmn-js-element-templates/pull/341))
+* `FEAT`: offer _Change_ in every template menu ([bpmn-io/bpmn-js-element-templates#321](https://github.com/bpmn-io/bpmn-js-element-templates/pull/321))
+* `FIX`: preserve dependent user input valid across template changes ([bpmn-io/bpmn-js-element-templates#335](https://github.com/bpmn-io/bpmn-js-element-templates/pull/335))
+
+### Key Changes in Properties Panel
+
+* `FEAT`: export `useDisplayedDiagnostic` hook, accepting local diagnostics ([bpmn-io/properties-panel#578](https://github.com/bpmn-io/properties-panel/pull/578))
+* `FEAT`: add `useDiagnosticClass` hook ([bpmn-io/properties-panel#578](https://github.com/bpmn-io/properties-panel/pull/578))
+* `FIX`: keep group header buttons on a single line, truncating their label if space is short ([bpmn-io/properties-panel#575](https://github.com/bpmn-io/properties-panel/pull/575))
+
+### Key Changes in Modeling
+
+* `FEAT`: add `zeebe:Case` marker on `bpmn:Process` and `zeebe:Stage` marker, with `alternative`, on `bpmn:SubProcess` ([camunda/zeebe-bpmn-moddle#96](https://github.com/camunda/zeebe-bpmn-moddle/pull/96))
+
 ## 5.40.0
 
 * `DEPS`: update to `bpmn-js-element-templates@2.41.0`
