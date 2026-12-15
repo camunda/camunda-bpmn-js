@@ -6,6 +6,8 @@ All notable changes to [camunda-bpmn-js](https://github.com/camunda/camunda-bpmn
 
 ___Note:__ Yet to be released changes appear here._
 
+## 5.41.0
+
 * `DEPS`: update to `@bpmn-io/properties-panel@3.62.0`
 * `DEPS`: update to `bpmn-js-element-templates@2.44.0`
 * `DEPS`: update to `zeebe-bpmn-moddle@2.1.0`
